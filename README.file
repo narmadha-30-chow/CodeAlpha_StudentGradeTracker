@@ -1,0 +1,40 @@
+# Student Grade Tracker
+
+## Description
+
+Student Grade Tracker is a simple Java console-based application developed as part of the CodeAlpha Java Programming Internship.
+
+The program allows users to enter student names and marks and generates a summary of the students' grades.
+
+## Features
+
+- Enter student names and marks
+- Calculate average marks
+- Find highest marks
+- Find lowest marks
+- Display student summary
+- Uses Java arrays
+
+## Technologies Used
+
+- Java
+- VS Code
+
+## How to Run
+
+1. Compile the program:
+   javac StudentGradeTracker.java
+
+2. Run the program:
+   java StudentGradeTracker
+
+## Sample Output
+
+Student Summary:
+Ravi - 85
+naresh - 98
+vijay- 72
+
+Average: 85.0
+Highest: 98
+Lowest: 72
